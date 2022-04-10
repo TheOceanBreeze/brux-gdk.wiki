@@ -1,3 +1,5 @@
 Welcome to the Brux GDK.
 
-TODO: Add TOC here after moving docs to wiki.
+All of this wiki's contents can be found in the "Pages" sidebar.
+
+
